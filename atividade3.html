@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Comandos Linux | Guia interativo</title>
+  <meta name="description" content="Consulte comandos básicos do terminal Linux, pesquise, filtre, ordene e salve seus favoritos.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://hernando-dev1.github.io/comandos-basicos-de-terminal/atividade3.html">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="atividade3.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+  <header>
+    <div class="cabecalho">
+      <h1>Guia interativo de comandos Linux</h1>
+      <nav aria-label="Navegação principal">
+        <ul>
+          <li><a href="index.html">Página inicial</a></li>
+          <li><a href="index.html#tabela-comandos">Resumo</a></li>
+          <li><a href="sobre.html">Sobre o projeto</a></li>
+          <li><a href="atividade3.html" aria-current="page">Guia interativo</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo" class="atividade-main">
+    <section class="painel-controles" aria-labelledby="titulo-controles">
+      <h2 id="titulo-controles">Encontre um comando</h2>
+      <div class="controles-grid">
+        <div class="campo-controle">
+          <label for="busca">Buscar por nome, descrição ou tag</label>
+          <input id="busca" type="search" placeholder="Ex.: copiar, pasta, chmod">
+        </div>
+        <div class="campo-controle">
+          <label for="categoria">Filtrar por categoria</label>
+          <select id="categoria">
+            <option value="">Todas as categorias</option>
+          </select>
+        </div>
+        <div class="campo-controle">
+          <label for="ordem">Ordenar resultados</label>
+          <select id="ordem">
+            <option value="nome-asc">Nome (A–Z)</option>
+            <option value="nome-desc">Nome (Z–A)</option>
+            <option value="nivel-asc">Nível (menor primeiro)</option>
+            <option value="nivel-desc">Nível (maior primeiro)</option>
+          </select>
+        </div>
+      </div>
+      <label class="favoritos-controle">
+        <input id="somente-favoritos" type="checkbox">
+        Mostrar somente favoritos
+      </label>
+    </section>
+
+    <section class="resumo" aria-labelledby="titulo-resumo">
+      <h2 id="titulo-resumo">Resumo dos resultados</h2>
+      <div class="resumo-grid">
+        <article class="resumo-item"><span>Total encontrado</span><strong id="total">0</strong></article>
+        <article class="resumo-item"><span>Nível médio</span><strong id="media">0</strong></article>
+        <article class="resumo-item"><span>Menor nível</span><strong id="menor">—</strong></article>
+        <article class="resumo-item"><span>Maior nível</span><strong id="maior">—</strong></article>
+      </div>
+    </section>
+
+    <section class="lista-section" aria-labelledby="titulo-lista">
+      <div class="lista-cabecalho">
+        <h2 id="titulo-lista">Comandos disponíveis</h2>
+        <p id="contador" aria-live="polite">Carregando comandos...</p>
+      </div>
+      <p id="mensagem" class="mensagem" role="status" aria-live="polite"></p>
+      <div id="lista-comandos" class="lista-comandos"></div>
+    </section>
+
+    <template id="modelo-comando">
+      <article class="cartao-comando">
+        <div class="cartao-topo">
+          <div>
+            <h3 class="comando-nome"></h3>
+            <span class="comando-categoria"></span>
+          </div>
+          <button class="botao-favorito" type="button" aria-pressed="false">☆ Favoritar</button>
+        </div>
+        <p class="comando-descricao"></p>
+        <p><strong>Sintaxe:</strong> <code class="comando-sintaxe"></code></p>
+        <p><strong>Exemplo:</strong> <code class="comando-exemplo"></code></p>
+        <div class="cartao-rodape">
+          <span class="comando-nivel"></span>
+          <span class="comando-tags"></span>
+        </div>
+      </article>
+    </template>
+  </main>
+
+  <footer>
+    <p><small>Projeto acadêmico — Linguagem de Script para Web · IFTM</small></p>
+    <p><a href="index.html">Voltar à página inicial</a></p>
+  </footer>
+</body>
+</html>

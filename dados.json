@@ -1,0 +1,268 @@
+[
+  {
+    "id": 1,
+    "nome": "pwd",
+    "categoria": "Navegação",
+    "descricao": "Mostra o caminho completo do diretório atual.",
+    "sintaxe": "pwd",
+    "exemplo": "pwd",
+    "nivel": 1,
+    "ativo": true,
+    "tags": [
+      "caminho",
+      "diretório",
+      "localização"
+    ],
+    "local": {
+      "sistema": "Linux",
+      "terminal": "bash"
+    }
+  },
+  {
+    "id": 2,
+    "nome": "ls",
+    "categoria": "Arquivos",
+    "descricao": "Lista os arquivos e diretórios do local atual.",
+    "sintaxe": "ls [opções] [caminho]",
+    "exemplo": "ls -la",
+    "nivel": 1,
+    "ativo": true,
+    "tags": [
+      "lista",
+      "arquivos",
+      "diretórios"
+    ],
+    "local": {
+      "sistema": "Linux",
+      "terminal": "bash"
+    }
+  },
+  {
+    "id": 3,
+    "nome": "cd",
+    "categoria": "Navegação",
+    "descricao": "Entra em outro diretório ou retorna para um diretório anterior.",
+    "sintaxe": "cd [diretório]",
+    "exemplo": "cd Documentos",
+    "nivel": 1,
+    "ativo": true,
+    "tags": [
+      "pasta",
+      "navegação",
+      "diretório"
+    ],
+    "local": {
+      "sistema": "Linux",
+      "terminal": "bash"
+    }
+  },
+  {
+    "id": 4,
+    "nome": "mkdir",
+    "categoria": "Arquivos",
+    "descricao": "Cria um novo diretório.",
+    "sintaxe": "mkdir [nome-da-pasta]",
+    "exemplo": "mkdir projetos",
+    "nivel": 1,
+    "ativo": true,
+    "tags": [
+      "criar",
+      "pasta",
+      "diretório"
+    ],
+    "local": {
+      "sistema": "Linux",
+      "terminal": "bash"
+    }
+  },
+  {
+    "id": 5,
+    "nome": "touch",
+    "categoria": "Arquivos",
+    "descricao": "Cria um arquivo vazio ou atualiza sua data de modificação.",
+    "sintaxe": "touch [arquivo]",
+    "exemplo": "touch anotacoes.txt",
+    "nivel": 1,
+    "ativo": true,
+    "tags": [
+      "arquivo",
+      "criar",
+      "texto"
+    ],
+    "local": {
+      "sistema": "Linux",
+      "terminal": "bash"
+    }
+  },
+  {
+    "id": 6,
+    "nome": "cp",
+    "categoria": "Arquivos",
+    "descricao": "Copia arquivos ou diretórios para outro local.",
+    "sintaxe": "cp [origem] [destino]",
+    "exemplo": "cp notas.txt backup/",
+    "nivel": 2,
+    "ativo": true,
+    "tags": [
+      "copiar",
+      "backup",
+      "arquivo"
+    ],
+    "local": {
+      "sistema": "Linux",
+      "terminal": "bash"
+    }
+  },
+  {
+    "id": 7,
+    "nome": "mv",
+    "categoria": "Arquivos",
+    "descricao": "Move ou renomeia arquivos e diretórios.",
+    "sintaxe": "mv [origem] [destino]",
+    "exemplo": "mv rascunho.txt trabalho.txt",
+    "nivel": 2,
+    "ativo": true,
+    "tags": [
+      "mover",
+      "renomear",
+      "arquivo"
+    ],
+    "local": {
+      "sistema": "Linux",
+      "terminal": "bash"
+    }
+  },
+  {
+    "id": 8,
+    "nome": "rm",
+    "categoria": "Arquivos",
+    "descricao": "Remove arquivos. Use com atenção, pois a remoção pode ser permanente.",
+    "sintaxe": "rm [opções] [arquivo]",
+    "exemplo": "rm arquivo-antigo.txt",
+    "nivel": 2,
+    "ativo": true,
+    "tags": [
+      "remover",
+      "excluir",
+      "arquivo"
+    ],
+    "local": {
+      "sistema": "Linux",
+      "terminal": "bash"
+    }
+  },
+  {
+    "id": 9,
+    "nome": "cat",
+    "categoria": "Texto",
+    "descricao": "Exibe o conteúdo de um ou mais arquivos no terminal.",
+    "sintaxe": "cat [arquivo]",
+    "exemplo": "cat README.md",
+    "nivel": 1,
+    "ativo": true,
+    "tags": [
+      "conteúdo",
+      "texto",
+      "ler"
+    ],
+    "local": {
+      "sistema": "Linux",
+      "terminal": "bash"
+    }
+  },
+  {
+    "id": 10,
+    "nome": "grep",
+    "categoria": "Texto",
+    "descricao": "Procura por um texto ou padrão dentro de arquivos ou saídas de comandos.",
+    "sintaxe": "grep [padrão] [arquivo]",
+    "exemplo": "grep \"erro\" log.txt",
+    "nivel": 3,
+    "ativo": true,
+    "tags": [
+      "buscar",
+      "texto",
+      "filtro"
+    ],
+    "local": {
+      "sistema": "Linux",
+      "terminal": "bash"
+    }
+  },
+  {
+    "id": 11,
+    "nome": "chmod",
+    "categoria": "Permissões",
+    "descricao": "Altera as permissões de leitura, escrita e execução de arquivos e diretórios.",
+    "sintaxe": "chmod [permissões] [arquivo]",
+    "exemplo": "chmod 755 script.sh",
+    "nivel": 3,
+    "ativo": true,
+    "tags": [
+      "permissões",
+      "segurança",
+      "execução"
+    ],
+    "local": {
+      "sistema": "Linux",
+      "terminal": "bash"
+    }
+  },
+  {
+    "id": 12,
+    "nome": "man",
+    "categoria": "Ajuda",
+    "descricao": "Abre o manual de um comando para consultar sua documentação.",
+    "sintaxe": "man [comando]",
+    "exemplo": "man ls",
+    "nivel": 1,
+    "ativo": true,
+    "tags": [
+      "manual",
+      "ajuda",
+      "documentação"
+    ],
+    "local": {
+      "sistema": "Linux",
+      "terminal": "bash"
+    }
+  },
+  {
+    "id": 13,
+    "nome": "whoami",
+    "categoria": "Sistema",
+    "descricao": "Mostra o nome do usuário que está executando a sessão atual.",
+    "sintaxe": "whoami",
+    "exemplo": "whoami",
+    "nivel": 1,
+    "ativo": true,
+    "tags": [
+      "usuário",
+      "sistema",
+      "identificação"
+    ],
+    "local": {
+      "sistema": "Linux",
+      "terminal": "bash"
+    }
+  },
+  {
+    "id": 14,
+    "nome": "df",
+    "categoria": "Sistema",
+    "descricao": "Mostra o espaço utilizado e disponível nos sistemas de arquivos.",
+    "sintaxe": "df [opções]",
+    "exemplo": "df -h",
+    "nivel": 2,
+    "ativo": true,
+    "tags": [
+      "disco",
+      "espaço",
+      "armazenamento"
+    ],
+    "local": {
+      "sistema": "Linux",
+      "terminal": "bash"
+    }
+  }
+]
