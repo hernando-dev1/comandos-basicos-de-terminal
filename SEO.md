@@ -1,4 +1,4 @@
-# Relatório de SEO — Atividade 2
+s# Relatório de SEO — Atividade 2
 
 **Projeto:** Comandos Básicos de Terminal  
 **Disciplina:** Linguagem de Script para Web — IFTM  

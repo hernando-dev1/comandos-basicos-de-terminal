@@ -1,4 +1,4 @@
-# Comandos Básicos de Terminal
+D# Comandos Básicos de Terminal
 
 Projeto desenvolvido para a disciplina Linguagem de Script para Web — IFTM, Campus Uberaba Parque Tecnológico.
 

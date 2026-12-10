@@ -8,7 +8,7 @@
   <meta name="keywords" content="comandos básicos de terminal, Linux para iniciantes, terminal">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://hernando-dev1.github.io/comandos-basicos-de-terminal/">
-  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
   <script src="app.js" type="module"></script>
 </head>
@@ -27,7 +27,7 @@
       </div>
       <nav id="menu" aria-label="Navegação principal">
         <ul>
-          <li><a href="index.html#destaques" aria-current="page">Comandos</a></li>
+          <li><a href="atividade3.html">Comandos</a></li>
           <li><a href="index.html#resumo">Resumo</a></li>
           <li><a href="index.html#dicas">Dicas</a></li>
           <li><a href="sobre.html">Sobre o projeto</a></li>
@@ -40,22 +40,43 @@
     <section id="destaques" aria-labelledby="t-destaques">
       <h2 id="t-destaques">Comandos em destaque</h2>
       <p class="introducao">Conheça comandos Linux para iniciantes e aprenda a usar o terminal em tarefas do dia a dia.</p>
+
       <article>
         <h3>Navegação entre diretórios com <code>cd</code></h3>
         <figure>
-          <img src="img/terminal.svg" alt="Ilustração de um terminal Linux com exemplos dos comandos pwd e ls" width="800" height="420">
-          <figcaption>Exemplo de comandos executados no terminal.</figcaption>
+          <picture>
+            <source srcset="img/comando-cd.webp" type="image/webp">
+            <img src="img/comando-cd.png" alt="Exemplo de uso do comando cd no terminal Linux para navegar entre diretórios" width="800" height="420">
+          </picture>
+          <figcaption>Exemplo de comandos executados no terminal com <code>cd</code>.</figcaption>
         </figure>
         <p>Use <code>cd pasta</code> para entrar em um diretório e <code>cd ..</code> para voltar um nível.</p>
       </article>
+
       <article>
         <h3>Listagem de arquivos com <code>ls</code></h3>
+        <figure>
+          <picture>
+            <source srcset="img/comando-ls.webp" type="image/webp">
+            <img src="img/comando-ls.png" alt="Exemplo de uso do comando ls -la no terminal Linux listando arquivos e permissões" width="800" height="420" loading="lazy">
+          </picture>
+          <figcaption>Exemplo de listagem detalhada de arquivos com <code>ls -la</code>.</figcaption>
+        </figure>
         <p>O comando <code>ls</code> mostra os itens da pasta atual, enquanto <code>ls -la</code> inclui arquivos ocultos e detalhes como permissões e tamanho.</p>
       </article>
+
       <article>
         <h3>Ajuste de permissões com <code>chmod</code></h3>
+        <figure>
+          <picture>
+            <source srcset="img/comando-chmod.webp" type="image/webp">
+            <img src="img/comando-chmod.png" alt="Exemplo de uso do comando chmod no terminal Linux alterando permissões de um script" width="800" height="420" loading="lazy">
+          </picture>
+          <figcaption>Exemplo de alteração de permissões com <code>chmod</code>.</figcaption>
+        </figure>
         <p>Com <code>chmod</code> você altera permissões de leitura, escrita e execução. Tenha cuidado ao aplicar permissões amplas.</p>
       </article>
+
       <p><a href="atividade3.html">Abrir o catálogo interativo completo de comandos</a></p>
     </section>
 

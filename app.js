@@ -86,6 +86,12 @@ if (lista) {
   let comandos = [];
   let nivelSelecionado = "todos";
 
+  const imagensPorComando = {
+    cd: "img/comando-cd.png",
+    ls: "img/comando-ls.png",
+    chmod: "img/comando-chmod.png"
+  };
+
   const nivelTexto = (nivel) => ({1:"Fácil", 2:"Moderado", 3:"Difícil"}[nivel] || "Não informado");
   const salvarFavoritos = () => localStorage.setItem("favoritos-comandos", JSON.stringify([...favoritos]));
 
@@ -232,11 +238,12 @@ if (lista) {
     if (botao.dataset.acao === "detalhes") {
       const dialogo = document.querySelector("#detalhe");
       const imagem = document.querySelector("#imagem-detalhe");
+      const caminhoImagem = imagensPorComando[comando.nome] || "img/terminal.svg";
       document.querySelector("#titulo-detalhe").textContent = `Comando ${comando.nome}`;
       document.querySelector("#descricao-detalhe").textContent = comando.descricao;
       document.querySelector("#sintaxe-detalhe").textContent = comando.sintaxe;
       document.querySelector("#exemplo-detalhe").textContent = comando.exemplo;
-      imagem.setAttribute("src", "img/terminal.svg");
+      imagem.setAttribute("src", caminhoImagem);
       imagem.setAttribute("alt", `Ilustração de terminal para explicar o comando ${comando.nome}`);
       dialogo.showModal();
     }

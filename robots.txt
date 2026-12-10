@@ -1,4 +1,4 @@
-User-agent: *
+sUser-agent: *
 Allow: /
 
 Sitemap: https://hernando-dev1.github.io/comandos-basicos-de-terminal/sitemap.xml
