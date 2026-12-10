@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="pt-BR">
+<html lang="pt-BR" data-tema="claro">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -25,6 +25,7 @@
   <meta name="twitter:description" content="Conheça a proposta deste guia introdutório de terminal Linux.">
   <meta name="twitter:image" content="https://hernando-dev1.github.io/comandos-basicos-de-terminal/img/og-comandos-terminal.png">
   <link rel="stylesheet" href="style.css">
+  <script src="app.js" type="module"></script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -51,19 +52,29 @@
 </head>
 <body>
   <a class="pular" href="#conteudo">Pular para o conteúdo</a>
-  <header>
+  <header class="topo">
     <div class="cabecalho">
-      <h1>Sobre o projeto</h1>
-      <nav aria-label="Navegação principal">
+      <div class="marca">
+        <h1>Sobre o projeto | Comandos Básicos de Terminal</h1>
+        <div class="acoes-topo">
+          <button type="button" id="btn-menu" class="botao-menu"
+            aria-expanded="true" aria-controls="menu">☰ Menu</button>
+          <button type="button" id="btn-tema" class="botao-tema"
+            aria-pressed="false">🌙 Tema escuro</button>
+        </div>
+      </div>
+      <nav id="menu" aria-label="Navegação principal">
         <ul>
-          <li><a href="index.html">Página inicial</a></li>
           <li><a href="index.html#destaques">Comandos</a></li>
-          <li><a href="index.html#tabela-comandos">Resumo</a></li>
+          <li><a href="index.html#resumo">Resumo</a></li>
+          <li><a href="index.html#dicas">Dicas</a></li>
+          <li><a href="sobre.html" aria-current="page">Sobre o projeto</a></li>
+          <li><a href="index.html#contato">Contato</a></li>
         </ul>
       </nav>
     </div>
   </header>
-  <main id="conteudo" class="pagina-sobre">
+<main id="conteudo" class="pagina-sobre">
     <section aria-labelledby="titulo-proposta">
       <h2 id="titulo-proposta">A proposta</h2>
       <p>O projeto <strong>Comandos Básicos de Terminal</strong> foi desenvolvido para apresentar, de forma simples e prática, alguns comandos utilizados no terminal Linux.</p>

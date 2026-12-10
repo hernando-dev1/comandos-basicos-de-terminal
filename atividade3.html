@@ -1,34 +1,42 @@
 <!doctype html>
-<html lang="pt-BR">
+<html lang="pt-BR" data-tema="claro">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Comandos Linux | Guia interativo</title>
-  <meta name="description" content="Consulte comandos básicos do terminal Linux, pesquise, filtre, ordene e salve seus favoritos.">
+  <title>Catálogo interativo de comandos Linux</title>
+  <meta name="description" content="Pesquise, filtre, ordene e favorite comandos básicos do terminal Linux.">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://hernando-dev1.github.io/comandos-basicos-de-terminal/atividade3.html">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="atividade3.css">
-  <script src="script.js" defer></script>
+  <script src="app.js" type="module"></script>
 </head>
 <body>
   <a class="pular" href="#conteudo">Pular para o conteúdo</a>
-  <header>
+  <header class="topo">
     <div class="cabecalho">
-      <h1>Guia interativo de comandos Linux</h1>
-      <nav aria-label="Navegação principal">
+      <div class="marca">
+        <h1>Catálogo interativo de comandos Linux</h1>
+        <div class="acoes-topo">
+          <button type="button" id="btn-menu" class="botao-menu"
+            aria-expanded="true" aria-controls="menu">☰ Menu</button>
+          <button type="button" id="btn-tema" class="botao-tema"
+            aria-pressed="false">🌙 Tema escuro</button>
+        </div>
+      </div>
+      <nav id="menu" aria-label="Navegação principal">
         <ul>
-          <li><a href="index.html">Página inicial</a></li>
-          <li><a href="index.html#tabela-comandos">Resumo</a></li>
+          <li><a href="index.html#destaques" aria-current="page">Comandos</a></li>
+          <li><a href="index.html#resumo">Resumo</a></li>
+          <li><a href="index.html#dicas">Dicas</a></li>
           <li><a href="sobre.html">Sobre o projeto</a></li>
-          <li><a href="atividade3.html" aria-current="page">Guia interativo</a></li>
+          <li><a href="index.html#contato">Contato</a></li>
         </ul>
       </nav>
     </div>
   </header>
-
-  <main id="conteudo" class="atividade-main">
+<main id="conteudo" class="atividade-main">
     <section class="painel-controles" aria-labelledby="titulo-controles">
       <h2 id="titulo-controles">Encontre um comando</h2>
       <div class="controles-grid">
@@ -38,9 +46,7 @@
         </div>
         <div class="campo-controle">
           <label for="categoria">Filtrar por categoria</label>
-          <select id="categoria">
-            <option value="">Todas as categorias</option>
-          </select>
+          <select id="categoria"><option value="">Todas as categorias</option></select>
         </div>
         <div class="campo-controle">
           <label for="ordem">Ordenar resultados</label>
@@ -52,9 +58,14 @@
           </select>
         </div>
       </div>
+      <div class="filtros-nivel" role="group" aria-label="Filtrar por nível">
+        <button type="button" class="filtro ativo" data-nivel="todos" aria-pressed="true">Todos</button>
+        <button type="button" class="filtro" data-nivel="1" aria-pressed="false">Fácil</button>
+        <button type="button" class="filtro" data-nivel="2" aria-pressed="false">Moderado</button>
+        <button type="button" class="filtro" data-nivel="3" aria-pressed="false">Difícil</button>
+      </div>
       <label class="favoritos-controle">
-        <input id="somente-favoritos" type="checkbox">
-        Mostrar somente favoritos
+        <input id="somente-favoritos" type="checkbox"> Mostrar somente favoritos
       </label>
     </section>
 
@@ -76,26 +87,19 @@
       <p id="mensagem" class="mensagem" role="status" aria-live="polite"></p>
       <div id="lista-comandos" class="lista-comandos"></div>
     </section>
-
-    <template id="modelo-comando">
-      <article class="cartao-comando">
-        <div class="cartao-topo">
-          <div>
-            <h3 class="comando-nome"></h3>
-            <span class="comando-categoria"></span>
-          </div>
-          <button class="botao-favorito" type="button" aria-pressed="false">☆ Favoritar</button>
-        </div>
-        <p class="comando-descricao"></p>
-        <p><strong>Sintaxe:</strong> <code class="comando-sintaxe"></code></p>
-        <p><strong>Exemplo:</strong> <code class="comando-exemplo"></code></p>
-        <div class="cartao-rodape">
-          <span class="comando-nivel"></span>
-          <span class="comando-tags"></span>
-        </div>
-      </article>
-    </template>
   </main>
+
+  <dialog id="detalhe" aria-labelledby="titulo-detalhe">
+    <div class="dialog-conteudo">
+      <button type="button" id="fechar-dialog" class="fechar-dialog" aria-label="Fechar detalhes">×</button>
+      <img id="imagem-detalhe" src="img/terminal.svg" alt="Ilustração de um terminal Linux" width="800" height="420">
+      <h2 id="titulo-detalhe">Detalhes do comando</h2>
+      <p id="descricao-detalhe"></p>
+      <p><strong>Sintaxe:</strong> <code id="sintaxe-detalhe"></code></p>
+      <p><strong>Exemplo:</strong> <code id="exemplo-detalhe"></code></p>
+      <form method="dialog"><button type="submit">Fechar</button></form>
+    </div>
+  </dialog>
 
   <footer>
     <p><small>Projeto acadêmico — Linguagem de Script para Web · IFTM</small></p>

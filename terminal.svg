@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" role="img">
+<rect width="800" height="420" rx="22" fill="#102a43"/>
+<rect x="0" y="0" width="800" height="54" rx="22" fill="#243b53"/>
+<circle cx="30" cy="27" r="9" fill="#e66b6b"/><circle cx="60" cy="27" r="9" fill="#e5a000"/><circle cx="90" cy="27" r="9" fill="#8ab17d"/>
+<text x="38" y="115" fill="#d9e2ec" font-family="monospace" font-size="28">$ pwd</text>
+<text x="38" y="165" fill="#9cc3e6" font-family="monospace" font-size="25">/home/usuario/projetos</text>
+<text x="38" y="235" fill="#d9e2ec" font-family="monospace" font-size="28">$ ls -la</text>
+<text x="38" y="285" fill="#a8c686" font-family="monospace" font-size="24">Documentos  Downloads  projetos</text>
+<text x="38" y="350" fill="#d9e2ec" font-family="monospace" font-size="25">$ _</text>
+</svg>
